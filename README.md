@@ -103,14 +103,15 @@ project's verified owner and paid once in HYPE on Elysium through `WeepholeRevie
 
 | Contract | Address |
 | --- | --- |
+| WeepholeRegistry, records of released scans | [`0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04`](https://elysium.kinetiq.xyz/address/0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04) |
 | WeepholePass | [`0x23076B109fB4657B2023805ac77D3c09C2936526`](https://elysium.kinetiq.xyz/address/0x23076B109fB4657B2023805ac77D3c09C2936526) |
 | WeepholeReview | [`0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3`](https://elysium.kinetiq.xyz/address/0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3) |
 | WeepholeFeed, HYPE/USD (read by both) | [`0xd67857cd2f52114820B7B49966032785320134e3`](https://elysium.kinetiq.xyz/address/0xd67857cd2f52114820B7B49966032785320134e3) |
 
 ### Earlier deployment on Robinhood Chain
 
-Weephole launched on Robinhood Chain, which still holds the registry of released scans and the first Pro pass, paid in
-ETH. A pass bought there keeps counting.
+Weephole launched on Robinhood Chain, which holds the first registry with the records written there before records
+moved to Elysium, and the first Pro pass, paid in ETH. A pass bought there keeps counting.
 
 | Contract | Address |
 | --- | --- |
