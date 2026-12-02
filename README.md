@@ -20,7 +20,7 @@ One Weephole score for any repo, site, token or X post, with the evidence behind
 ---
 
 Paste a GitHub repo, a website, a contract or token address, or an X post. Weephole reads the code, the site and the
-contracts on Robinhood Chain, Base, Ethereum and Arbitrum, then gives one Weephole score with the evidence behind every
+contracts on Robinhood Chain, Base, Ethereum, Arbitrum, BNB Chain and HyperEVM, then gives one Weephole score with the evidence behind every
 part: security, whether the product does what it says, the repository's history, the builder behind it, the token's
 holders and the site's health. Teams scan privately before a launch, and a verified owner sees where each open key,
 approval and contract power sits.
@@ -71,17 +71,30 @@ The weights of the parts that apply are scaled to 100. **STRONG** starts at 85, 
 | Free | Free | 2 new scans a day per address, every public card, your owner report once you prove a project is yours |
 | Pro | $15 for 30 days | More scans, a rescan with an alert when your code or site changes, 40 questions and 3 deeper checks a day, a 50-token watchlist |
 
-Pro is paid in ETH on Robinhood Chain through `WeepholePass`, at the Chainlink ETH/USD rate of the moment. Each pass adds
-30 days, with no subscription.
+Pro is paid in HYPE on Elysium through `WeepholePass`, at the HYPE/USD price of `WeepholeFeed` at the moment you pay.
+Each pass adds 30 days, with no subscription.
+
+**Reviews · Coming soon**
+
+| Review | Price | Scope | Also included |
+| :--- | :--- | :--- | :--- |
+| Token Review | $49 | 1 contract, up to 500 nSLOC | 1 read after fixes within 14 days |
+| Project Review | $149 | Up to 5 contracts and 2,000 nSLOC, with the repository and site | 3 reads after fixes within 30 days, 30 days of Pro |
+| Protocol Review | $399 | Up to 20 contracts and 8,000 nSLOC, with the repository and site | 10 reads after fixes within 60 days, 60 days of Pro |
+
+A Review runs every check on the scope, from start to finish on its own, and hands the team a report with each finding
+and a plain explanation, a review page with a README badge, and a record on Robinhood Chain. It is ordered by the
+project's verified owner and paid once in HYPE on Elysium through `WeepholeReview`.
+[What a review reads](https://github.com/weephole/docs/blob/main/reviews.md)
 
 ## Repositories
 
 | Repository | What it holds |
 | :--- | :--- |
-| [contracts](https://github.com/weephole/contracts) | The Solidity contracts on Robinhood Chain, their tests, and a byte-for-byte rebuild of every deployed contract |
+| [contracts](https://github.com/weephole/contracts) | The Solidity contracts on Robinhood Chain and Elysium, their tests, and a byte-for-byte rebuild of every deployed contract |
 | [interfaces](https://github.com/weephole/interfaces) | ABIs and addresses as JSON and as const TypeScript |
 | [api](https://github.com/weephole/api) | The public read API at `https://weephole.run/v1`, with examples in curl, Node and Python |
-| [docs](https://github.com/weephole/docs) | How a scan works, how the score is made, how to read a card, pricing |
+| [docs](https://github.com/weephole/docs) | How a scan works, how the score is made, how to read a card, pricing and Reviews |
 | [verify](https://github.com/weephole/verify) | Checks the live deployment and the API from your machine |
 
 ## Contracts on Robinhood Chain
@@ -92,4 +105,12 @@ Pro is paid in ETH on Robinhood Chain through `WeepholePass`, at the Chainlink E
 | WeepholeRegistry | [`0xf316597654286C39dC880270360bBd20710c7976`](https://robinhoodchain.blockscout.com/address/0xf316597654286C39dC880270360bBd20710c7976) |
 | Chainlink ETH/USD (read by the pass) | [`0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9`](https://robinhoodchain.blockscout.com/address/0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9) |
 
-[All addresses](https://github.com/weephole/interfaces/blob/main/deployments/4663.json) · `git clone --recurse-submodules https://github.com/weephole/contracts && node contracts/script/reproduce.mjs` rebuilds each one and compares it with the chain.
+## Contracts on Elysium
+
+| Contract | Address |
+| --- | --- |
+| WeepholePass | [`0x23076B109fB4657B2023805ac77D3c09C2936526`](https://elysium.kinetiq.xyz/address/0x23076B109fB4657B2023805ac77D3c09C2936526) |
+| WeepholeReview | [`0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3`](https://elysium.kinetiq.xyz/address/0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3) |
+| WeepholeFeed, HYPE/USD (read by both) | [`0xd67857cd2f52114820B7B49966032785320134e3`](https://elysium.kinetiq.xyz/address/0xd67857cd2f52114820B7B49966032785320134e3) |
+
+All addresses: [Robinhood Chain](https://github.com/weephole/interfaces/blob/main/deployments/4663.json) · [Elysium](https://github.com/weephole/interfaces/blob/main/deployments/99901.json) · `git clone --recurse-submodules https://github.com/weephole/contracts && node contracts/script/reproduce.mjs` rebuilds each one and compares it with its chain.
