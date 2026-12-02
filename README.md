@@ -20,7 +20,7 @@ One Weephole score for any repo, site, token or X post, with the evidence behind
 ---
 
 Paste a GitHub repo, a website, a contract or token address, or an X post. Weephole reads the code, the site and the
-contracts on Robinhood Chain, Base, Ethereum, Arbitrum, BNB Chain and HyperEVM, then gives one Weephole score with the evidence behind every
+contracts on Robinhood Chain, Elysium, Base, Ethereum, Arbitrum, BNB Chain and HyperEVM, then gives one Weephole score with the evidence behind every
 part: security, whether the product does what it says, the repository's history, the builder behind it, the token's
 holders and the site's health. Teams scan privately before a launch, and a verified owner sees where each open key,
 approval and contract power sits.
