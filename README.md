@@ -74,8 +74,9 @@ The weights of the parts that apply are scaled to 100. **STRONG** starts at 85, 
 | Free | Free | 2 new scans a day per address, every public card, your owner report once you prove a project is yours |
 | Pro | $15 for 30 days | More scans, a rescan with an alert when your code or site changes, 40 questions and 3 deeper checks a day, a 50-token watchlist |
 
-Pro is paid in HYPE on Elysium through `WeepholePass`, at the HYPE/USD price of `WeepholeFeed` at the moment you pay.
-Each pass adds 30 days, with no subscription.
+Pro is paid in ETH on Robinhood Chain through `WeepholePass`, at the Chainlink ETH/USD price at the moment you pay. The
+other direct way is HYPE on Elysium, through the `WeepholePass` there at the HYPE/USD price of `WeepholeFeed`. Each pass
+adds 30 days, with no subscription.
 
 **Reviews · Coming soon**
 
@@ -113,7 +114,7 @@ project's verified owner and paid once through `WeepholeReview`.
 ### Contracts on Elysium
 
 Elysium holds a second registry, where a project whose contract lives on Elysium is recorded as well, and the pass
-and Review contract paid in HYPE.
+and Review contract for paying in HYPE, the other direct way.
 
 | Contract | Address |
 | --- | --- |
