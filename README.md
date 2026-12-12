@@ -8,7 +8,7 @@ One Weephole score for any repo, site, token or X post, with the evidence behind
 
 <p>
   <a href="https://weephole.run"><img src="https://img.shields.io/badge/Site-weephole.run-4b3cf5?style=flat-square&labelColor=0d0e1a" alt="Site"></a>
-  <a href="https://elysium.kinetiq.xyz"><img src="https://img.shields.io/badge/Elysium-99901-4b3cf5?style=flat-square&labelColor=0d0e1a" alt="Elysium 99901"></a>
+  <a href="https://robinhoodchain.blockscout.com"><img src="https://img.shields.io/badge/Robinhood_Chain-4663-4b3cf5?style=flat-square&labelColor=0d0e1a" alt="Robinhood Chain 4663"></a>
   <a href="https://github.com/weephole/contracts#reproduce-the-deployment"><img src="https://img.shields.io/badge/bytecode-reproducible-4b3cf5?style=flat-square&labelColor=0d0e1a&logo=ethereum&logoColor=white" alt="Reproducible bytecode"></a>
   <a href="https://github.com/weephole/api"><img src="https://img.shields.io/badge/API-public-4b3cf5?style=flat-square&labelColor=0d0e1a" alt="Public API"></a>
   <img src="https://img.shields.io/badge/license-MIT-4b3cf5?style=flat-square&labelColor=0d0e1a" alt="MIT">
@@ -19,13 +19,14 @@ One Weephole score for any repo, site, token or X post, with the evidence behind
 
 ---
 
-Weephole runs on Elysium. Paste a GitHub repo, a website, a contract or token address, or an X post. Weephole reads
-the code, the site and the contracts on Elysium, Base, Ethereum, Arbitrum, BNB Chain, HyperEVM and Robinhood Chain, then
-gives one Weephole score with the evidence behind every part: security, whether the product does what it says, the
+Weephole runs on Robinhood Chain. Paste a GitHub repo, a website, a contract or token address, or an X post. Weephole
+reads the code, the site and the contracts on Robinhood Chain, Elysium, Base, Ethereum, Arbitrum, BNB Chain and
+HyperEVM, then gives one Weephole score with the evidence behind every part: security, whether the product does what it says, the
 repository's history, the builder behind it, the token's holders and the site's health. Teams scan privately before a
 launch, and a verified owner sees where each open key, approval and contract power sits.
 
-A contract address pasted on its own is looked for on Elysium first. Pro passes and Reviews are paid in HYPE on Elysium.
+A contract address pasted on its own is looked for on Robinhood Chain first, then on Elysium. Results with a verified
+owner are recorded on Robinhood Chain, and a project whose contract lives on Elysium is recorded there as well.
 
 ## How a scan works
 
@@ -86,37 +87,39 @@ Each pass adds 30 days, with no subscription.
 
 A Review runs every check on the scope, from start to finish on its own, and hands the team a report with each finding
 and a plain explanation, a review page with a README badge, and an onchain record in `WeepholeRegistry`. It is ordered by the
-project's verified owner and paid once in HYPE on Elysium through `WeepholeReview`.
+project's verified owner and paid once through `WeepholeReview`.
 [What a review reads](https://github.com/weephole/docs/blob/main/reviews.md)
 
 ## Repositories
 
 | Repository | What it holds |
 | :--- | :--- |
-| [contracts](https://github.com/weephole/contracts) | The Solidity contracts on Elysium and Robinhood Chain, their tests, and a byte-for-byte rebuild of every deployed contract |
+| [contracts](https://github.com/weephole/contracts) | The Solidity contracts on Robinhood Chain and Elysium, their tests, and a byte-for-byte rebuild of every deployed contract |
 | [interfaces](https://github.com/weephole/interfaces) | ABIs and addresses as JSON and as const TypeScript |
 | [api](https://github.com/weephole/api) | The public read API at `https://weephole.run/v1`, with examples in curl, Node and Python |
 | [docs](https://github.com/weephole/docs) | How a scan works, how the score is made, how to read a card, pricing and Reviews |
 | [verify](https://github.com/weephole/verify) | Checks the live deployment and the API from your machine |
 
-## Contracts on Elysium
+## Contracts on Robinhood Chain
 
 | Contract | Address |
 | --- | --- |
-| WeepholeRegistry, records of released scans | [`0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04`](https://elysium.kinetiq.xyz/address/0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04) |
+| WeepholeRegistry, records of released scans | [`0xf316597654286C39dC880270360bBd20710c7976`](https://robinhoodchain.blockscout.com/address/0xf316597654286C39dC880270360bBd20710c7976) |
+| WeepholePass | [`0xd67857cd2f52114820B7B49966032785320134e3`](https://robinhoodchain.blockscout.com/address/0xd67857cd2f52114820B7B49966032785320134e3) |
+| WeepholeReview | [`0xC75170A8b3c89d5ad3Dd9BAA0eB0449A3b2F9B4f`](https://robinhoodchain.blockscout.com/address/0xC75170A8b3c89d5ad3Dd9BAA0eB0449A3b2F9B4f) |
+| WeepholeRouter | [`0xCC9F7f80BFC26e67ae59EC6667d161b9aeCaBEBe`](https://robinhoodchain.blockscout.com/address/0xCC9F7f80BFC26e67ae59EC6667d161b9aeCaBEBe) |
+| Chainlink ETH/USD (read by the pass and the Review contract) | [`0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9`](https://robinhoodchain.blockscout.com/address/0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9) |
+
+### Contracts on Elysium
+
+Elysium holds a second registry, where a project whose contract lives on Elysium is recorded as well, and the pass
+and Review contract paid in HYPE.
+
+| Contract | Address |
+| --- | --- |
+| WeepholeRegistry | [`0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04`](https://elysium.kinetiq.xyz/address/0x9c8c11d21C73aCB373AdbC57B7f8429b3b477f04) |
 | WeepholePass | [`0x23076B109fB4657B2023805ac77D3c09C2936526`](https://elysium.kinetiq.xyz/address/0x23076B109fB4657B2023805ac77D3c09C2936526) |
 | WeepholeReview | [`0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3`](https://elysium.kinetiq.xyz/address/0xb2B96dEEb0C406A9c4d2ac79841DC81FAf2914E3) |
 | WeepholeFeed, HYPE/USD (read by both) | [`0xd67857cd2f52114820B7B49966032785320134e3`](https://elysium.kinetiq.xyz/address/0xd67857cd2f52114820B7B49966032785320134e3) |
 
-### Earlier deployment on Robinhood Chain
-
-Weephole launched on Robinhood Chain, which holds the first registry with the records written there before records
-moved to Elysium, and the first Pro pass, paid in ETH. A pass bought there keeps counting.
-
-| Contract | Address |
-| --- | --- |
-| WeepholeRegistry | [`0xf316597654286C39dC880270360bBd20710c7976`](https://robinhoodchain.blockscout.com/address/0xf316597654286C39dC880270360bBd20710c7976) |
-| WeepholePass | [`0xd67857cd2f52114820B7B49966032785320134e3`](https://robinhoodchain.blockscout.com/address/0xd67857cd2f52114820B7B49966032785320134e3) |
-| Chainlink ETH/USD (read by the pass) | [`0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9`](https://robinhoodchain.blockscout.com/address/0x78F3556b67E17Df817D51Ef5a990cDaF09E8d3A9) |
-
-All addresses: [Elysium](https://github.com/weephole/interfaces/blob/main/deployments/99901.json) · [Robinhood Chain](https://github.com/weephole/interfaces/blob/main/deployments/4663.json) · `git clone --recurse-submodules https://github.com/weephole/contracts && node contracts/script/reproduce.mjs` rebuilds each one and compares it with its chain.
+All addresses: [Robinhood Chain](https://github.com/weephole/interfaces/blob/main/deployments/4663.json) · [Elysium](https://github.com/weephole/interfaces/blob/main/deployments/99901.json) · `git clone --recurse-submodules https://github.com/weephole/contracts && node contracts/script/reproduce.mjs` rebuilds each one and compares it with its chain.
