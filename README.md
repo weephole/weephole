@@ -77,7 +77,7 @@ The weights of the parts that apply are scaled to 100. **STRONG** starts at 85, 
 Pro is paid in ETH on Robinhood Chain through `WeepholePass`, at the Chainlink ETH/USD price at the moment you pay. The
 other direct way is HYPE on Elysium, through the `WeepholePass` there at the HYPE/USD price of `WeepholeFeed`. Each pass
 adds 30 days, with no subscription. Pro also comes from burning the Weephole coin on Robinhood Chain ($12 of it for 30
-days), and the launch offer gives 3 months for $9 in ETH, all of it spent buying back and burning the coin.
+days, or $1 for a stored scan), and the launch offer gives 3 months for $9 in ETH, all of it spent buying back and burning the coin.
 
 **Reviews · Coming soon**
 
