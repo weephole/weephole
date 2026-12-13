@@ -33,7 +33,7 @@ owner are recorded on Robinhood Chain, and a project whose contract lives on Ely
 | Part | What Weephole reads |
 | :--- | :--- |
 | Repository | Every file and the commit history: keys in code and in past commits, dependency advisories, tests, CI, lockfile, policy, license, branch protection, signed commits |
-| Site | Every page with its scripts: keys in the bundle, wallet requests wider than the action needs, security headers, domain, DNS and certificate, speed on a phone |
+| Site | Every page with its scripts: keys in the bundle, wallet requests wider than the action needs, security headers, domain, DNS and certificate, wallet blocklists, speed on a phone |
 | Contracts | Verified source, who controls each contract, mint, pause, upgrade, fee and blacklist powers, static analysis, and a buy and a sell on a fork, then each owner power used on that fork |
 | Token | The top ten holders' share, the deployer and the wallets it funded, liquidity, trading controls, linked wallets and first-block buyers |
 | Reality check | The site opened in a sandboxed browser and used like a visitor would, its API and the chain compared with what the project says |
