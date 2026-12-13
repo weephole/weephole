@@ -79,7 +79,7 @@ other direct way is HYPE on Elysium, through the `WeepholePass` there at the HYP
 adds 30 days, with no subscription. Pro also comes from burning the Weephole coin on Robinhood Chain ($12 of it for 30
 days, or $1 for a stored scan), and the launch offer gives 3 months for $9 in ETH, all of it spent buying back and burning the coin.
 
-**Reviews · Coming soon**
+**Reviews**
 
 | Review | Price | Scope | Also included |
 | :--- | :--- | :--- | :--- |
