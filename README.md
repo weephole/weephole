@@ -20,12 +20,13 @@ One Weephole score for any repo, site, token or X post, with the evidence behind
 ---
 
 Weephole runs on Robinhood Chain. Paste a GitHub repo, a website, a contract or token address, or an X post. Weephole
-reads the code, the site and the contracts on Robinhood Chain, Elysium, Base, Ethereum, Arbitrum, BNB Chain and
-HyperEVM, then gives one Weephole score with the evidence behind every part: security, whether the product does what it says, the
+reads the code, the site and the contracts on Robinhood Chain, Elysium, Base, Ethereum, Arbitrum, BNB Chain,
+HyperEVM and Solana, then gives one Weephole score with the evidence behind every part: security, whether the product does what it says, the
 repository's history, the builder behind it, the token's holders and the site's health. Teams scan privately before a
 launch, and a verified owner sees where each open key, approval and contract power sits.
 
-A contract address pasted on its own is looked for on Robinhood Chain first, then on Elysium. Results with a verified
+A contract address pasted on its own is looked for on Robinhood Chain first, then on Elysium,
+then on the other EVM chains. Results with a verified
 owner are recorded on Robinhood Chain, and a project whose contract lives on Elysium is recorded there as well.
 
 ## How a scan works
